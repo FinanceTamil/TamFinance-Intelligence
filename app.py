@@ -118,6 +118,8 @@ def reset_workspace_data():
     st.session_state["source_sheet"] = None
     st.session_state["saved_column_mapping"] = {}
 
+    st.session_state.pop("upload_error_actual", None)
+    st.session_state.pop("upload_error_budget", None)
     st.session_state["upload_version"] += 1
 
 
@@ -178,6 +180,14 @@ def remember_upload():
         return
 
     content = uploaded.getvalue()
+    from core.data_loader import validate_upload
+    try:
+        validate_upload(uploaded.name, content)
+    except ValueError as exc:
+        st.session_state["upload_error_actual"] = str(exc)
+        return
+    st.session_state.pop("upload_error_actual", None)
+
 
     digest = hashlib.sha256(content).hexdigest()
 
@@ -425,6 +435,7 @@ if page == "Executive Overview":
         st.write("Explore an integrated FP&A, forecasting, risk and financial intelligence workspace using synthetic data.")
         st.button("Launch Interactive Demo", key="welcome_demo", on_click=launch_recruiter_demo, type="primary")
         st.caption("No uploads or API key required. Launching replaces the current workspace.")
+        st.button("Analyse Your Own Financial Data", on_click=lambda: st.session_state.update(workspace_navigation="Financial Data Centre"), key="welcome_upload")
 
         render_section(
             "Company Workspace",
@@ -551,39 +562,11 @@ elif page == "Financial Data Centre":
         from io import BytesIO
 
         if is_public_demo():
-
-            sample_name = st.selectbox(
-                "Select demonstration dataset",
-                ['sample_financial_data.csv', 'sample_extended_financial_data.csv'],
-                key="demo_remember_upload"
-            )
-
-            if st.button(
-                "Load sample dataset",
-                key="load_demo_remember_upload"
-            ):
-
-                sample_path = Path("data") / sample_name
-
-                if not sample_path.is_file():
-
-                    st.error("Sample dataset is missing.")
-
-                else:
-
-                    sample_file = BytesIO(
-                        sample_path.read_bytes()
-                    )
-
-                    sample_file.name = sample_name
-
-                    st.session_state[f'financial_upload_{st.session_state["upload_version"]}'] = sample_file
-
-                    remember_upload()
-
-                    st.rerun()
-
+            st.warning("Use only synthetic or authorised non-confidential data. Files are processed on the cloud server, not solely on your device. Do not upload personal or sensitive information.")
+            allowed = st.checkbox("I confirm this file contains no confidential or personal information and I am authorised to upload it.", key="public_upload_consent_actual")
         else:
+            allowed = True
+        if allowed:
             st.file_uploader(
                 "Financial Dataset",
                 type=["csv", "xlsx"],
@@ -592,8 +575,12 @@ elif page == "Financial Data Centre":
                     f'{st.session_state["upload_version"]}'
                 ),
                 on_change=remember_upload,
-                help="CSV or XLSX. Maximum 50 MB."
+                help="CSV or XLSX. Maximum 10 MB in public mode."
             )
+
+
+    if st.session_state.get("upload_error_actual"):
+        st.error(st.session_state["upload_error_actual"])
 
     source_file = get_source_file()
 

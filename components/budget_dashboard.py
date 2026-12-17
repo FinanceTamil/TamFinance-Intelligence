@@ -130,6 +130,14 @@ def remember_budget_upload():
         return
 
     content = uploaded.getvalue()
+    from core.data_loader import validate_upload
+    try:
+        validate_upload(uploaded.name, content)
+    except ValueError as exc:
+        st.session_state["upload_error_budget"] = str(exc)
+        return
+    st.session_state.pop("upload_error_budget", None)
+
 
     digest = hashlib.sha256(
         content
@@ -301,45 +309,18 @@ def render_budget_data_centre(
     from io import BytesIO
 
     if is_public_demo():
-
-        sample_name = st.selectbox(
-            "Select demonstration dataset",
-            ['sample_budget_data.csv'],
-            key="demo_remember_budget_upload"
-        )
-
-        if st.button(
-            "Load sample dataset",
-            key="load_demo_remember_budget_upload"
-        ):
-
-            sample_path = Path("data") / sample_name
-
-            if not sample_path.is_file():
-
-                st.error("Sample dataset is missing.")
-
-            else:
-
-                sample_file = BytesIO(
-                    sample_path.read_bytes()
-                )
-
-                sample_file.name = sample_name
-
-                st.session_state[f"budget_upload_{version}"] = sample_file
-
-                remember_budget_upload()
-
-                st.rerun()
-
+        st.warning("Use only synthetic or authorised non-confidential data. Files are processed on the cloud server, not solely on your device. Do not upload personal or sensitive information.")
+        allowed = st.checkbox("I confirm this file contains no confidential or personal information and I am authorised to upload it.", key="public_upload_consent_budget")
     else:
+        allowed = True
+    if allowed:
         st.file_uploader(
             "Budget Dataset",
             type=["csv", "xlsx"],
             key=f"budget_upload_{version}",
             on_change=remember_budget_upload
         )
+
 
     if st.button(
         "Clear Budget Dataset",
@@ -357,6 +338,9 @@ def render_budget_data_centre(
         ] = None
 
         st.rerun()
+
+    if st.session_state.get("upload_error_budget"):
+        st.error(st.session_state["upload_error_budget"])
 
     content = st.session_state.get(
         "budget_source_bytes"

@@ -1,4 +1,4 @@
-﻿import os
+import os
 
 
 def is_public_demo():
@@ -30,8 +30,8 @@ def get_privacy_notice():
 
         return (
             "Public portfolio demonstration. "
-            "Use synthetic financial data only. "
-            "Do not upload confidential company information."
+            "Use synthetic or authorised non-confidential data only. "
+            "Do not upload confidential or personal information. External AI is disabled."
         )
 
     return (
