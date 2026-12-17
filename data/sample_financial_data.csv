@@ -1,0 +1,32 @@
+
+Transaction Date,Account Name,Amount,Department
+2026-01-31,Product Sales,120000,Sales
+2026-01-31,Service Revenue,35000,Sales
+2026-01-31,Direct Costs,-35000,Operations
+2026-01-31,Staff Salaries,-45000,HR
+2026-01-31,Marketing Expenses,-15000,Marketing
+2026-01-31,Technology Costs,-12000,IT
+2026-01-31,Office Rent,-5000,Administration
+2026-01-31,Depreciation,-3000,Finance
+2026-01-31,Interest Expense,-2000,Finance
+2026-01-31,Tax Expense,-10000,Finance
+2026-02-28,Product Sales,135000,Sales
+2026-02-28,Service Revenue,40000,Sales
+2026-02-28,Direct Costs,-40000,Operations
+2026-02-28,Staff Salaries,-47000,HR
+2026-02-28,Marketing Expenses,-18000,Marketing
+2026-02-28,Technology Costs,-13000,IT
+2026-02-28,Office Rent,-5000,Administration
+2026-02-28,Depreciation,-3000,Finance
+2026-02-28,Interest Expense,-2000,Finance
+2026-02-28,Tax Expense,-12000,Finance
+2026-03-31,Product Sales,150000,Sales
+2026-03-31,Service Revenue,45000,Sales
+2026-03-31,Direct Costs,-45000,Operations
+2026-03-31,Staff Salaries,-48000,HR
+2026-03-31,Marketing Expenses,-20000,Marketing
+2026-03-31,Technology Costs,-14000,IT
+2026-03-31,Office Rent,-5000,Administration
+2026-03-31,Depreciation,-3000,Finance
+2026-03-31,Interest Expense,-2000,Finance
+2026-03-31,Tax Expense,-14000,Finance

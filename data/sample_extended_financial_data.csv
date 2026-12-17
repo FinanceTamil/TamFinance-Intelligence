@@ -1,0 +1,241 @@
+Transaction Date,Account Name,Amount,Department
+2024-01-31,Product Sales,86917.67,Sales
+2024-01-31,Service Revenue,24908.32,Sales
+2024-01-31,Direct Costs,-28284.14,Operations
+2024-01-31,Staff Salaries,-35276.32,HR
+2024-01-31,Marketing Expenses,-8782.53,Marketing
+2024-01-31,Technology Costs,-8904.28,IT
+2024-01-31,Office Rent,-4500.00,Administration
+2024-01-31,Depreciation,-2500.00,Finance
+2024-01-31,Interest Expense,-1800.00,Finance
+2024-01-31,Tax Expense,-5444.68,Finance
+2024-02-29,Product Sales,90872.65,Sales
+2024-02-29,Service Revenue,26191.97,Sales
+2024-02-29,Direct Costs,-25333.45,Operations
+2024-02-29,Staff Salaries,-35349.71,HR
+2024-02-29,Marketing Expenses,-9756.58,Marketing
+2024-02-29,Technology Costs,-9022.28,IT
+2024-02-29,Office Rent,-4500.00,Administration
+2024-02-29,Depreciation,-2500.00,Finance
+2024-02-29,Interest Expense,-1815.00,Finance
+2024-02-29,Tax Expense,-7196.90,Finance
+2024-03-31,Product Sales,97834.92,Sales
+2024-03-31,Service Revenue,27036.13,Sales
+2024-03-31,Direct Costs,-28991.40,Operations
+2024-03-31,Staff Salaries,-35453.95,HR
+2024-03-31,Marketing Expenses,-13088.69,Marketing
+2024-03-31,Technology Costs,-8424.53,IT
+2024-03-31,Office Rent,-4500.00,Administration
+2024-03-31,Depreciation,-2500.00,Finance
+2024-03-31,Interest Expense,-1830.00,Finance
+2024-03-31,Tax Expense,-7520.62,Finance
+2024-04-30,Product Sales,100095.56,Sales
+2024-04-30,Service Revenue,27533.98,Sales
+2024-04-30,Direct Costs,-31639.92,Operations
+2024-04-30,Staff Salaries,-36064.10,HR
+2024-04-30,Marketing Expenses,-11933.38,Marketing
+2024-04-30,Technology Costs,-9319.84,IT
+2024-04-30,Office Rent,-4500.00,Administration
+2024-04-30,Depreciation,-2500.00,Finance
+2024-04-30,Interest Expense,-1845.00,Finance
+2024-04-30,Tax Expense,-7456.82,Finance
+2024-05-31,Product Sales,105171.97,Sales
+2024-05-31,Service Revenue,27622.19,Sales
+2024-05-31,Direct Costs,-30985.66,Operations
+2024-05-31,Staff Salaries,-36040.60,HR
+2024-05-31,Marketing Expenses,-9512.86,Marketing
+2024-05-31,Technology Costs,-9295.82,IT
+2024-05-31,Office Rent,-4500.00,Administration
+2024-05-31,Depreciation,-2500.00,Finance
+2024-05-31,Interest Expense,-1860.00,Finance
+2024-05-31,Tax Expense,-9524.81,Finance
+2024-06-30,Product Sales,110578.22,Sales
+2024-06-30,Service Revenue,29794.81,Sales
+2024-06-30,Direct Costs,-31765.19,Operations
+2024-06-30,Staff Salaries,-36958.51,HR
+2024-06-30,Marketing Expenses,-10674.45,Marketing
+2024-06-30,Technology Costs,-9004.46,IT
+2024-06-30,Office Rent,-4500.00,Administration
+2024-06-30,Depreciation,-2500.00,Finance
+2024-06-30,Interest Expense,-1875.00,Finance
+2024-06-30,Tax Expense,-10773.85,Finance
+2024-07-31,Product Sales,97494.52,Sales
+2024-07-31,Service Revenue,29807.79,Sales
+2024-07-31,Direct Costs,-28177.79,Operations
+2024-07-31,Staff Salaries,-37852.20,HR
+2024-07-31,Marketing Expenses,-10728.27,Marketing
+2024-07-31,Technology Costs,-9775.04,IT
+2024-07-31,Office Rent,-4500.00,Administration
+2024-07-31,Depreciation,-2500.00,Finance
+2024-07-31,Interest Expense,-1890.00,Finance
+2024-07-31,Tax Expense,-7969.75,Finance
+2024-08-31,Product Sales,100394.25,Sales
+2024-08-31,Service Revenue,30400.70,Sales
+2024-08-31,Direct Costs,-32909.71,Operations
+2024-08-31,Staff Salaries,-38511.81,HR
+2024-08-31,Marketing Expenses,-10723.80,Marketing
+2024-08-31,Technology Costs,-9426.75,IT
+2024-08-31,Office Rent,-4500.00,Administration
+2024-08-31,Depreciation,-2500.00,Finance
+2024-08-31,Interest Expense,-1905.00,Finance
+2024-08-31,Tax Expense,-7579.47,Finance
+2024-09-30,Product Sales,117240.31,Sales
+2024-09-30,Service Revenue,30984.73,Sales
+2024-09-30,Direct Costs,-32608.83,Operations
+2024-09-30,Staff Salaries,-37745.81,HR
+2024-09-30,Marketing Expenses,-15293.23,Marketing
+2024-09-30,Technology Costs,-9965.57,IT
+2024-09-30,Office Rent,-4500.00,Administration
+2024-09-30,Depreciation,-2500.00,Finance
+2024-09-30,Interest Expense,-1920.00,Finance
+2024-09-30,Tax Expense,-10922.90,Finance
+2024-10-31,Product Sales,123879.97,Sales
+2024-10-31,Service Revenue,33168.76,Sales
+2024-10-31,Direct Costs,-36583.84,Operations
+2024-10-31,Staff Salaries,-39073.76,HR
+2024-10-31,Marketing Expenses,-10198.34,Marketing
+2024-10-31,Technology Costs,-9595.71,IT
+2024-10-31,Office Rent,-4500.00,Administration
+2024-10-31,Depreciation,-2500.00,Finance
+2024-10-31,Interest Expense,-1935.00,Finance
+2024-10-31,Tax Expense,-13165.52,Finance
+2024-11-30,Product Sales,131205.47,Sales
+2024-11-30,Service Revenue,33539.64,Sales
+2024-11-30,Direct Costs,-39252.47,Operations
+2024-11-30,Staff Salaries,-39852.21,HR
+2024-11-30,Marketing Expenses,-15093.06,Marketing
+2024-11-30,Technology Costs,-10214.51,IT
+2024-11-30,Office Rent,-4500.00,Administration
+2024-11-30,Depreciation,-2500.00,Finance
+2024-11-30,Interest Expense,-1950.00,Finance
+2024-11-30,Tax Expense,-12845.71,Finance
+2024-12-31,Product Sales,140168.62,Sales
+2024-12-31,Service Revenue,34198.78,Sales
+2024-12-31,Direct Costs,-36885.84,Operations
+2024-12-31,Staff Salaries,-39806.40,HR
+2024-12-31,Marketing Expenses,-13463.59,Marketing
+2024-12-31,Technology Costs,-10248.34,IT
+2024-12-31,Office Rent,-4500.00,Administration
+2024-12-31,Depreciation,-2500.00,Finance
+2024-12-31,Interest Expense,-1965.00,Finance
+2024-12-31,Tax Expense,-16249.56,Finance
+2025-01-31,Product Sales,117798.53,Sales
+2025-01-31,Service Revenue,35075.01,Sales
+2025-01-31,Direct Costs,-32549.09,Operations
+2025-01-31,Staff Salaries,-40033.15,HR
+2025-01-31,Marketing Expenses,-11215.83,Marketing
+2025-01-31,Technology Costs,-10699.61,IT
+2025-01-31,Office Rent,-4750.00,Administration
+2025-01-31,Depreciation,-3000.00,Finance
+2025-01-31,Interest Expense,-1980.00,Finance
+2025-01-31,Tax Expense,-12161.47,Finance
+2025-02-28,Product Sales,119782.63,Sales
+2025-02-28,Service Revenue,37338.71,Sales
+2025-02-28,Direct Costs,-38214.37,Operations
+2025-02-28,Staff Salaries,-40717.91,HR
+2025-02-28,Marketing Expenses,-13278.77,Marketing
+2025-02-28,Technology Costs,-10361.69,IT
+2025-02-28,Office Rent,-4750.00,Administration
+2025-02-28,Depreciation,-3000.00,Finance
+2025-02-28,Interest Expense,-1995.00,Finance
+2025-02-28,Tax Expense,-11200.90,Finance
+2025-03-31,Product Sales,123520.05,Sales
+2025-03-31,Service Revenue,36884.61,Sales
+2025-03-31,Direct Costs,-39478.47,Operations
+2025-03-31,Staff Salaries,-41298.33,HR
+2025-03-31,Marketing Expenses,-13832.33,Marketing
+2025-03-31,Technology Costs,-10912.72,IT
+2025-03-31,Office Rent,-4750.00,Administration
+2025-03-31,Depreciation,-3000.00,Finance
+2025-03-31,Interest Expense,-2010.00,Finance
+2025-03-31,Tax Expense,-11280.70,Finance
+2025-04-30,Product Sales,125814.83,Sales
+2025-04-30,Service Revenue,39407.98,Sales
+2025-04-30,Direct Costs,-38382.55,Operations
+2025-04-30,Staff Salaries,-41658.53,HR
+2025-04-30,Marketing Expenses,-11757.85,Marketing
+2025-04-30,Technology Costs,-11252.71,IT
+2025-04-30,Office Rent,-4750.00,Administration
+2025-04-30,Depreciation,-3000.00,Finance
+2025-04-30,Interest Expense,-2025.00,Finance
+2025-04-30,Tax Expense,-13099.04,Finance
+2025-05-31,Product Sales,135712.02,Sales
+2025-05-31,Service Revenue,39125.11,Sales
+2025-05-31,Direct Costs,-37747.39,Operations
+2025-05-31,Staff Salaries,-43142.67,HR
+2025-05-31,Marketing Expenses,-14245.30,Marketing
+2025-05-31,Technology Costs,-11533.76,IT
+2025-05-31,Office Rent,-4750.00,Administration
+2025-05-31,Depreciation,-3000.00,Finance
+2025-05-31,Interest Expense,-2040.00,Finance
+2025-05-31,Tax Expense,-14594.50,Finance
+2025-06-30,Product Sales,141763.69,Sales
+2025-06-30,Service Revenue,42484.41,Sales
+2025-06-30,Direct Costs,-45866.27,Operations
+2025-06-30,Staff Salaries,-43240.26,HR
+2025-06-30,Marketing Expenses,-12684.53,Marketing
+2025-06-30,Technology Costs,-11249.30,IT
+2025-06-30,Office Rent,-4750.00,Administration
+2025-06-30,Depreciation,-3000.00,Finance
+2025-06-30,Interest Expense,-2055.00,Finance
+2025-06-30,Tax Expense,-15350.69,Finance
+2025-07-31,Product Sales,130662.74,Sales
+2025-07-31,Service Revenue,43588.93,Sales
+2025-07-31,Direct Costs,-40563.84,Operations
+2025-07-31,Staff Salaries,-42866.28,HR
+2025-07-31,Marketing Expenses,-12312.36,Marketing
+2025-07-31,Technology Costs,-23811.52,IT
+2025-07-31,Office Rent,-4750.00,Administration
+2025-07-31,Depreciation,-3000.00,Finance
+2025-07-31,Interest Expense,-2070.00,Finance
+2025-07-31,Tax Expense,-11219.42,Finance
+2025-08-31,Product Sales,128089.73,Sales
+2025-08-31,Service Revenue,44775.64,Sales
+2025-08-31,Direct Costs,-42857.82,Operations
+2025-08-31,Staff Salaries,-44288.77,HR
+2025-08-31,Marketing Expenses,-12999.18,Marketing
+2025-08-31,Technology Costs,-12081.50,IT
+2025-08-31,Office Rent,-4750.00,Administration
+2025-08-31,Depreciation,-3000.00,Finance
+2025-08-31,Interest Expense,-2085.00,Finance
+2025-08-31,Tax Expense,-12700.77,Finance
+2025-09-30,Product Sales,156151.50,Sales
+2025-09-30,Service Revenue,45558.74,Sales
+2025-09-30,Direct Costs,-43210.81,Operations
+2025-09-30,Staff Salaries,-44280.57,HR
+2025-09-30,Marketing Expenses,-14520.52,Marketing
+2025-09-30,Technology Costs,-12137.06,IT
+2025-09-30,Office Rent,-4750.00,Administration
+2025-09-30,Depreciation,-3000.00,Finance
+2025-09-30,Interest Expense,-2100.00,Finance
+2025-09-30,Tax Expense,-19427.82,Finance
+2025-10-31,Product Sales,160477.75,Sales
+2025-10-31,Service Revenue,45515.43,Sales
+2025-10-31,Direct Costs,-44323.58,Operations
+2025-10-31,Staff Salaries,-45121.00,HR
+2025-10-31,Marketing Expenses,-12319.62,Marketing
+2025-10-31,Technology Costs,-12888.53,IT
+2025-10-31,Office Rent,-4750.00,Administration
+2025-10-31,Depreciation,-3000.00,Finance
+2025-10-31,Interest Expense,-2115.00,Finance
+2025-10-31,Tax Expense,-20368.86,Finance
+2025-11-30,Product Sales,174941.09,Sales
+2025-11-30,Service Revenue,47462.47,Sales
+2025-11-30,Direct Costs,-53275.83,Operations
+2025-11-30,Staff Salaries,-44634.37,HR
+2025-11-30,Marketing Expenses,-19730.60,Marketing
+2025-11-30,Technology Costs,-12563.22,IT
+2025-11-30,Office Rent,-4750.00,Administration
+2025-11-30,Depreciation,-3000.00,Finance
+2025-11-30,Interest Expense,-2130.00,Finance
+2025-11-30,Tax Expense,-20579.88,Finance
+2025-12-31,Product Sales,192700.16,Sales
+2025-12-31,Service Revenue,48104.39,Sales
+2025-12-31,Direct Costs,-56428.43,Operations
+2025-12-31,Staff Salaries,-46031.84,HR
+2025-12-31,Marketing Expenses,-19917.06,Marketing
+2025-12-31,Technology Costs,-12903.92,IT
+2025-12-31,Office Rent,-4750.00,Administration
+2025-12-31,Depreciation,-3000.00,Finance
+2025-12-31,Interest Expense,-2145.00,Finance
+2025-12-31,Tax Expense,-23907.07,Finance

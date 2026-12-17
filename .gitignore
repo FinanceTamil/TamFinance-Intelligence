@@ -1,0 +1,93 @@
+
+# ==========================================
+# TAMFINANCE INTELLIGENCE
+# GIT SECURITY AND PROJECT HYGIENE
+# ==========================================
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.so
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.hypothesis/
+
+# Development tools
+.vscode/
+.idea/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Credentials and private keys
+credentials.json
+service_account.json
+secrets.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Generated financial reports
+exports/
+reports/
+downloads/
+
+# Financial datasets
+data/*
+!data/sample_financial_data.csv
+!data/sample_budget_data.csv
+!data/sample_extended_financial_data.csv
+
+# Uploaded and confidential information
+uploads/
+private/
+confidential/
+customer_data/
+client_data/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Development backups
+app_backup*.py
+*_backup*.py
+*.bak
+*.backup
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build files
+build/
+dist/
+*.egg-info/
