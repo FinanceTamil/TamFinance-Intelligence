@@ -258,6 +258,20 @@ def mapped_selectbox(
 # SIDEBAR
 # ==========================================
 
+def launch_recruiter_demo():
+    from core.demo_workspace import prepare_demo, install_demo
+    try:
+        prepared = prepare_demo()
+        reset_workspace_data()
+        install_demo(prepared)
+        st.session_state["company_input"] = "NovaPay Technologies"
+        st.session_state["industry_input"] = "General Corporate"
+        st.session_state["currency_input"] = "EUR"
+        st.session_state["workspace_navigation"] = "Executive Overview"
+    except Exception as error:
+        st.session_state["demo_error"] = str(error)
+
+
 with st.sidebar:
 
     render_brand()
@@ -271,6 +285,8 @@ with st.sidebar:
     st.info(get_privacy_notice())
 
     st.divider()
+
+    st.button("Launch Interactive Demo", on_click=launch_recruiter_demo, use_container_width=True)
 
     st.subheader("Company Configuration")
 
@@ -347,7 +363,7 @@ with st.sidebar:
             "AI CFO Assistant",
             "Report Centre"
         ],
-        index=1,
+        index=0,
         key="workspace_navigation",
         label_visibility="collapsed"
     )
@@ -377,6 +393,9 @@ with st.sidebar:
 # EXECUTIVE OVERVIEW
 # ==========================================
 
+if st.session_state.get("demo_error"):
+    st.error(st.session_state.pop("demo_error"))
+
 if page == "Executive Overview":
 
     render_header(
@@ -401,6 +420,11 @@ if page == "Executive Overview":
         )
 
     else:
+
+        st.markdown("### From financial data to strategic decisions.")
+        st.write("Explore an integrated FP&A, forecasting, risk and financial intelligence workspace using synthetic data.")
+        st.button("Launch Interactive Demo", key="welcome_demo", on_click=launch_recruiter_demo, type="primary")
+        st.caption("No uploads or API key required. Launching replaces the current workspace.")
 
         render_section(
             "Company Workspace",

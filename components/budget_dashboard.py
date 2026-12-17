@@ -1651,19 +1651,16 @@ def render_budget_dashboard(
         f"{company} | {industry} | {currency}"
     )
 
-    with st.expander(
-        "Budget Data Management",
-        expanded=not st.session_state[
-            "budget_confirmed"
-        ]
-    ):
-
-        render_budget_data_centre(
-            df,
-            currency
-        )
-
     budget = get_confirmed_budget(df)
+
+    if budget is not None:
+        if st.button("Replace or edit budget", key="edit_confirmed_budget"):
+            invalidate_budget_confirmation()
+            st.rerun()
+    else:
+        with st.expander("Budget Data Management", expanded=True):
+            render_budget_data_centre(df, currency)
+        budget = get_confirmed_budget(df)
 
     if budget is None:
 
